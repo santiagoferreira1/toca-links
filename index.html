@@ -21,6 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://santiagoferreira1.github.io/toca-links/og-image.png">
 
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap">
@@ -159,7 +160,53 @@ footer strong{color:var(--ink);font-weight:600}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:radial-gradient(120% 45% at 50% 0%, var(--page-hi) 0%, transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20300%22%20preserveAspectRatio%3D%22xMidYMax%20slice%22%3E%0A%3Cpolygon%20fill%3D%22%23E6DAC5%22%20points%3D%220%2C170%2030%2C140%2052%2C150%2080%2C110%20104%2C126%20130%2C96%20150%2C108%20176%2C80%20200%2C98%20226%2C70%20250%2C92%20270%2C84%20300%2C112%20326%2C100%20352%2C128%20376%2C118%20400%2C138%20400%2C300%200%2C300%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%2280%2C110%20104%2C126%2092%2C160%2066%2C150%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%22226%2C70%20250%2C92%20236%2C124%20214%2C110%22/%3E%0A%3Cpolygon%20fill%3D%22%23DCCCB0%22%20points%3D%220%2C210%2024%2C186%2046%2C196%2072%2C160%2098%2C176%20120%2C150%20146%2C170%20168%2C148%20192%2C170%20212%2C152%20236%2C178%20262%2C158%20290%2C184%20316%2C170%20344%2C198%20372%2C184%20400%2C204%20400%2C300%200%2C300%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%2272%2C160%2098%2C176%2084%2C214%2060%2C200%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%22262%2C158%20290%2C184%20274%2C220%20250%2C200%22/%3E%0A%3Cpolygon%20fill%3D%22%23CFBC9B%22%20points%3D%220%2C250%2034%2C224%2058%2C236%2096%2C196%20120%2C214%20152%2C186%20182%2C212%20200%2C176%20222%2C206%20252%2C190%20280%2C214%20312%2C198%20340%2C228%20370%2C214%20400%2C236%20400%2C300%200%2C300%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%22200%2C176%20222%2C206%20210%2C240%20188%2C222%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%2296%2C196%20120%2C214%20106%2C250%2084%2C234%22/%3E%0A%3Cpolygon%20fill%3D%22%23AD946D%22%20points%3D%22168%2C300%20174%2C284%20184%2C272%20199%2C264%20214%2C270%20225%2C282%20232%2C300%22/%3E%0A%3Cpolygon%20fill%3D%22%239F8660%22%20points%3D%22199%2C264%20214%2C270%20225%2C282%20232%2C300%20210%2C300%20205%2C281%22/%3E%0A%3Cpolygon%20fill%3D%22%238A7150%22%20points%3D%22181%2C300%20188%2C287%20199%2C280%20211%2C286%20219%2C300%22/%3E%0A%3C/svg%3E") center bottom / 100% 55% no-repeat;
 }
-@media (min-width:700px){body::before{background-size:auto,100% 60%}}
+/* telas largas: desenho de montanhas próprio para tela larga (picos inteiros, caverna sem esticar) */
+@media (min-width:700px){body::before{background-image:radial-gradient(120% 45% at 50% 0%, var(--page-hi) 0%, transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201600%20560%22%20preserveAspectRatio%3D%22xMidYMax%20slice%22%3E%0A%3Cpolygon%20fill%3D%22%23E6DAC5%22%20points%3D%220%2C296%20175%2C79%20349%2C261%20498%2C93%20650%2C273%20782%2C127%20953%2C278%201103%2C70%201262%2C260%201393%2C138%201541%2C291%201600%2C139%201600%2C560%200%2C560%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%22175%2C79%20349%2C261%20271%2C444%20167%2C179%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%22498%2C93%20650%2C273%20582%2C455%20490%2C192%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%22782%2C127%20953%2C278%20877%2C433%20774%2C210%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%221103%2C70%201262%2C260%201191%2C451%201095%2C174%22/%3E%0A%3Cpolygon%20fill%3D%22%23E0D2BA%22%20points%3D%221393%2C138%201541%2C291%201475%2C448%201385%2C222%22/%3E%0A%3Cpolygon%20fill%3D%22%23DCCCB0%22%20points%3D%220%2C383%20149%2C295%20292%2C375%20425%2C280%20569%2C400%20707%2C292%20815%2C398%20932%2C270%201075%2C399%201229%2C241%201354%2C372%201496%2C275%201600%2C386%201600%2C560%200%2C560%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%22149%2C295%20292%2C375%20228%2C467%20141%2C339%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%22425%2C280%20569%2C400%20505%2C528%20417%2C346%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%22707%2C292%20815%2C398%20767%2C513%20699%2C350%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%22932%2C270%201075%2C399%201011%2C535%20924%2C340%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%221229%2C241%201354%2C372%201298%2C509%201221%2C313%22/%3E%0A%3Cpolygon%20fill%3D%22%23D4C2A3%22%20points%3D%221496%2C275%201600%2C386%201554%2C505%201488%2C336%22/%3E%0A%3Cpolygon%20fill%3D%22%23CFBC9B%22%20points%3D%220%2C455%20118%2C384%20218%2C473%20347%2C374%20464%2C462%20599%2C410%20715%2C465%20829%2C383%20947%2C475%201051%2C379%201157%2C463%201263%2C397%201387%2C473%201488%2C372%201588%2C469%201600%2C412%201600%2C560%200%2C560%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%22118%2C384%20218%2C473%20173%2C573%20110%2C432%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%22347%2C374%20464%2C462%20412%2C561%20339%2C422%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%22599%2C410%20715%2C465%20663%2C534%20591%2C440%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%22829%2C383%20947%2C475%20894%2C577%20821%2C433%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%221051%2C379%201157%2C463%201110%2C558%201043%2C425%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%221263%2C397%201387%2C473%201332%2C561%201255%2C438%22/%3E%0A%3Cpolygon%20fill%3D%22%23C6B290%22%20points%3D%221488%2C372%201588%2C469%201543%2C576%201480%2C425%22/%3E%0A%3Cpolygon%20fill%3D%22%23AD946D%22%20points%3D%22726%2C560%20740%2C523%20763%2C496%20798%2C477%20832%2C491%20858%2C519%20874%2C560%22/%3E%0A%3Cpolygon%20fill%3D%22%239F8660%22%20points%3D%22798%2C477%20832%2C491%20858%2C519%20874%2C560%20823%2C560%20812%2C516%22/%3E%0A%3Cpolygon%20fill%3D%22%238A7150%22%20points%3D%22756%2C560%20772%2C530%20798%2C514%20825%2C528%20844%2C560%22/%3E%0A%3C/svg%3E");background-size:auto,100% 62%}}
+
+/* ================= VERSÃO DESKTOP (a partir de 1024 px) =================
+   O celular continua exatamente igual: tudo abaixo só vale em telas largas. */
+@media (min-width:1024px){
+  body{padding-block:56px 140px}
+  .wrap{
+    max-width:1180px;display:grid;gap:28px 32px;align-items:start;
+    grid-template-columns:380px minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:
+      "hero alugar alugar"
+      "hero eventos comunidade"
+      "hero eventos contato"
+      "hero precos precos"
+      "hero rodape rodape";
+  }
+  header{grid-area:hero;position:sticky;top:56px;align-self:start;
+    background:color-mix(in srgb,var(--page-hi) 72%,transparent);
+    border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);
+    border-radius:20px;padding:40px 32px 36px;gap:20px;
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .brand{flex-direction:column;gap:12px}
+  .brand svg{width:240px}
+  .wordmark{align-items:center;text-align:center}
+  .wordmark .name{font-size:78px}
+  .wordmark .top{font-size:22px}
+  .wordmark .pill{font-size:14px}
+  .tag{font-size:16px;max-width:30ch}
+  section[aria-label="Alugar jogos"]{grid-area:alugar;display:grid;gap:12px 16px;
+    grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+    grid-template-areas:"principal vitrine" "passos passos"}
+  section[aria-label="Alugar jogos"] .link.main{grid-area:principal;padding:20px 22px}
+  section[aria-label="Alugar jogos"] .link.main b{font-size:1.2rem}
+  section[aria-label="Alugar jogos"] .link:not(.main){grid-area:vitrine;align-self:stretch}
+  section[aria-label="Alugar jogos"] .steps{grid-area:passos;
+    background:color-mix(in srgb,var(--page-hi) 70%,transparent);border-radius:12px;padding:14px 10px}
+  section[aria-label="Alugar jogos"] .steps li{flex-direction:row;justify-content:center;text-align:left;font-size:.88rem}
+  section[aria-label="Eventos"]{grid-area:eventos}
+  section[aria-label="Comunidade"]{grid-area:comunidade}
+  section[aria-label="Contato"]{grid-area:contato}
+  .prices{grid-area:precos;padding:22px 26px}
+  .prices ul{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,auto);gap:6px 32px}
+  footer{grid-area:rodape;flex-direction:row;justify-content:center;gap:14px}
+  footer span+span::before{content:"·";margin-right:14px;color:var(--ink-soft)}
+  a.event{min-height:100%}
+}
 </style>
 </head>
 <body>
